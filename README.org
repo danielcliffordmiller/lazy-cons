@@ -1,0 +1,4 @@
+* Lazy Cons
+
+Library to work with lazy cons lists - inspired by the "streams"
+concept from Higher Order Perl.
